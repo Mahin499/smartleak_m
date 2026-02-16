@@ -1,0 +1,7 @@
+{
+  "sensors": [
+    { "id": "s_demo_1", "sensor_id": "SEN-DEM-1", "sensor_name": "Demo Sensor 1", "latitude": 0, "longitude": 0, "status": "active", "valve_state": "OPEN" }
+  ],
+  "readings": [],
+  "alerts": []
+}
